@@ -1,5 +1,5 @@
 **Sys-140 System Fundamentals**
-**Introduction to Binary and Gates**
+**Data Types and Representation**
 
 Binary:
 Made of 1 and 0
