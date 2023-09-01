@@ -6,5 +6,5 @@ Numbers can be displayed through numerous systems, primarily being decimal, bina
 
 ![](https://miro.medium.com/v2/resize:fit:720/format:webp/0*MSDyHMutKMcHWp8t.png)
 <br>(Athapathu, 2017)
-<br>Resource
+:-:<br>Resource
 <br>Athapathu, R. (2018, August 25). Number systems - decimal, binary, octal and hexadecimal. Medium. https://medium.com/coderscorner/number-systems-decimal-binary-octal-and-hexadecimal-5e567e55ab28 
