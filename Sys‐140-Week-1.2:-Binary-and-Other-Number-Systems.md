@@ -5,6 +5,6 @@ Numbers can be displayed through numerous systems, primarily being decimal, bina
 <br>Understanding different types of number systems is crucial to have a strong base in learning digital forensics. This is how systems relay their information. For instance, binary code needs to be understood in order to know how an IP address works. This is similar to a MAC address as well. Computers use the binary system instead of the decimal system because of the simplicity. For instance, instead of having the ability to use ten digits, binary only allows computers to communicate with two. Understanding that one means on and zero means off (also true and false, respectively) unlocks a lot of knowledge in the computing world. It is crucial to have this baseline knowledge so learning more advanced information in the following years of college can come more easily.
 
 ![](https://miro.medium.com/v2/resize:fit:720/format:webp/0*MSDyHMutKMcHWp8t.png)
-(Athapathu, 2017)
-Resource
-Athapathu, R. (2018, August 25). Number systems - decimal, binary, octal and hexadecimal. Medium. https://medium.com/coderscorner/number-systems-decimal-binary-octal-and-hexadecimal-5e567e55ab28 
+<br>(Athapathu, 2017)
+<br>Resource
+<br>Athapathu, R. (2018, August 25). Number systems - decimal, binary, octal and hexadecimal. Medium. https://medium.com/coderscorner/number-systems-decimal-binary-octal-and-hexadecimal-5e567e55ab28 
