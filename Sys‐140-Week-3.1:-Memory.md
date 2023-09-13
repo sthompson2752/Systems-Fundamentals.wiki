@@ -1,5 +1,5 @@
 **Systems Fundamentals**
 <br>**Memory**
 
-<br>This chapter discusses the memory of a computer and the various aspects of it.
-<br>
+<br>This chapter discusses the memory of a computer and the various aspects of it. RAM is one of the main types of memory. Random-access memory, or RAM, can be divided into dynamic RAM, DRAM, and static RAM, STRAM. DRAM, although slower than SRAM, is the cheapest out of the two. It is slower because of its refresh process. SRAM, also known as cache memory, is in charge of using the data that is most frequently used. This allows the CPU to have quick access to it. Overall, memory is most often found in the cache, DRAM, or hard drive. Respectively, these were stated from fastest to slowest response times.
+<br>There are several different memory module types including DDR, DDR2, DDR3, and DDR4. The speed of the memory chip that can be used is decided by the chipset of a computer. It can be hard to tell the difference between all of them. They all have a heat spreader to keep heat away from the memory itself. Memory chips can have many different features as well which are determined by the computer system. This includes parity or non-parity, error correcting code (ECC), unbuffered or buffered memory, serial presence detect (SPD), single-sided memory, and double-sided memory.
