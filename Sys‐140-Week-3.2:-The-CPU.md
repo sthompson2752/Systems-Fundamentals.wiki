@@ -1,2 +1,5 @@
-<br>...
-<br>...
+**Systems Fundamentals**
+<br>**The CPU**
+
+<br>This lab explored how instructions work within a CPU. The program used in the VM showed how instructions can be moved from the RAM and into registers. It also showed how data can be added, moved, and compared within the registers. First, instructions need to be added to the RAM. Once they are double clicked, the instructions are executed to the registers. The most difficult part of this lab was at the end, when two instructions needed to be added to complete the task given. This demonstrated that seemingly simple tasks can take multiple steps to complete within a computer. 
+<br>I found the directions of this lab very easy to understand. The pictures that showed how to set up the lab were very clear and useful. I believe that pictures are easier to set up a lab versus text directions. I enjoyed this lab because when this topic was first explained in the lecture, I was lost. Once I could see the instructions and movements, I began to understand more.
