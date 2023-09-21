@@ -1,5 +1,5 @@
 **Systems Fundamentals**
-<br>**Process Monitor**
+<br>**Volatility**
 
 <br>This lab used a tool called "volatility" to take a look at the physical memory of some images. After downloading the necessary files, a command prompt was opened for the image provided. By typing "dir", I was able to see the current directory of the image. This showed that the files I was going to need were present. Using the command imageinfo tells the user specific information about the image. For instance, I was able to see what the image date and time  was. I also used the pslist command to see the memory address, PID (Process ID), and Hnds (handles) of different processes. Using the hashdump command showed hashes of various passwords in the system. Firefox was located in the pslist. From that information, I was able to gather Firefox's open handle amount and process ID. I was able to get the imageinfo and pslist for another image after this as well. This took a bit more time since I was trying to do it without instructions but I was able to complete this relatively quickly.
 
