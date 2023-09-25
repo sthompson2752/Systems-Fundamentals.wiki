@@ -1,5 +1,16 @@
 **Systems Fundamentals**
 <br>**Partitions**
 
-<br>...
-<br>...
+<br>File system:
+<br>
+
+<br>Physical disk:
+<br>
+
+<br>Volume:
+<br>
+
+<br>Partition:
+<br>
+
+<br>reflection
