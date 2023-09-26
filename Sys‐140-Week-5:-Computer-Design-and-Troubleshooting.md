@@ -1,5 +1,5 @@
 **Systems Fundamentals**
 <br>**Computer Design and Troubleshooting**
 
-<br>...
+<br>different workstation types
 <br>...
