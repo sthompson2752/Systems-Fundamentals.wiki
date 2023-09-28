@@ -10,7 +10,11 @@
 <br>Link: [8TB SSD](https://www.newegg.com/p/0D9-0009-00CK3)
 
 <br>Find and compare 2 hard drives of the same capacity from the website newegg.com that have a significant price difference.  What may be the reason for this, include one specification to back up your thoughts.
-<br>
+<br>Hard Drive 1:
+<br>Seagate BarraCuda Hard Drive / 4TB / $74.99
+<br>Hard Drive 2:
+<br>Seagate IronWolf Pro / 4TB / $139.99
+<br>These two 4TB hard drives may have such a significant price difference due to the fact that 
 
 <br>Compare an SSD to a Hard Drive. Do a feature-to-feature comparison for at least 2 features other than size.
 <br>
