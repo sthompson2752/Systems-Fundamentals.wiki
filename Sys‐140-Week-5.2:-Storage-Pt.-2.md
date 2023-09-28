@@ -14,10 +14,12 @@
 <br>Seagate BarraCuda Hard Drive / 4TB / $74.99 / [Link](https://www.newegg.com/seagate-barracuda-st4000dm004-4tb/p/N82E16822179299?Item=N82E16822179299)
 <br>Hard Drive 2:
 <br>Seagate IronWolf Pro / 4TB / $139.99 / [Link](https://www.newegg.com/seagate-ironwolf-pro-st4000ne001-4tb/p/N82E16822184797?Item=N82E16822184797)
-<br>These two 4TB hard drives may have such a significant price difference due to the fact that 
+<br>These two 4TB hard drives may have such a significant price difference due to the fact that they have various different specifications. The cheap hard drive is simple and only provides a basic storage upgrade. On the other hand, the expensive hard drive has an all-CMR portfolio, three year rescue data recovery service, and is optimized for NAS. The cheaper drive does not have these descriptions and is more so for the basic user who wants more space for their music, games, and movies.
 
 <br>Compare an SSD to a Hard Drive. Do a feature-to-feature comparison for at least 2 features other than size.
-<br>
+<br>I will compare the hard drive and SSD from the first two questions.
+<br>Seagate hard drive:
+<br>Samsung SSD: 
 
 <br>Briefly describe the difference between SAN and NAS. Storage Area Network vs. Network-attached storage.
 <br>
