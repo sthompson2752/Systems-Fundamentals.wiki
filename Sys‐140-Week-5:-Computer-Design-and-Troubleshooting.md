@@ -2,4 +2,4 @@
 <br>**Computer Design and Troubleshooting**
 
 <br>There are various different workstation types that all have different purposes. Engineers use computer-aided design (CAD) and computer-aided manufacturing (CAM) devices to design and create projects. Gamers use gaming PCs that are commonly self-built. An audio/video editing workstation is able to edit sounds well. Furthermore, other types of workstations include virtualization workstations, thin client workstations, thick client workstations, home theater PCs, home servers, industrial computers, mobile computers, and more. Each of these devices are designed with different hardware and software to suit the needs of the user. 
-<br>...
+<br>The motherboard, chipset, and CPU are all closely related and work together a lot within a computer. This makes it crucial that when designing a computer, each of these components work well together. A computer's power supply is also an important factor to consider. The storage  subsystem, display subsystem, and audio subsystem are two other components that should be determined by the future user of a device.
