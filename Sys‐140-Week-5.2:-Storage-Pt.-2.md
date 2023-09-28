@@ -23,3 +23,5 @@
 
 <br>Briefly describe the difference between SAN and NAS. Storage Area Network vs. Network-attached storage.
 <br>Storage area network, or SAN, connects via a fast fiber channel and does not rely on a LAN. On the other hand, Network-attached storage, or NAS, uses typical Ethernet connections and does rely on a LAN.
+
+<br>Completing this research has opened my eyes to how many variations of capacities there are for hard drives and SSDs. Hard drives seem to be able to have much larger capacities than SSDs. For instance, the two I compared in this research had 22TB and 8TB capacities. Additionally, it is interesting to see how much of a price difference there can be between two hard drives that have the same capacity. Some hard drives are basic while others have a lot of built in features that some users may want to use. There must be so many options for hard drives and SSDs because all users have different wants and needs.
