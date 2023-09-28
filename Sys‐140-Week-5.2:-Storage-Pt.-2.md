@@ -2,7 +2,8 @@
 <br>**Storage Pt. 2**
 
 <br>What is the largest capacity single hard drive you can find for sale on the internet(newegg.com or amazon.com are good options)? What is the capacity? How much does it cost?
-<br>
+<br>The largest single hard drive I can find is the Seagate Exos X22 22TB SATA 6Gb/s 3.5" Enterprise Hard Drive. It is 22TB and costs $289.99.
+<br>Link: [22TB Hard Drive](https://www.newegg.com/seagate-exos-x22-st22000nm001e-22tb/p/1Z4-002P-02HS7?Item=9SIA994JZ26813&cm_sp=SP-_-2085659-_-0-_-1-_-9SIA994JZ26813-_-large%20hard%20drive-_-drive|hard-_-1)
 
 <br>What is the largest capacity single SSD you can find for sale on the internet(newegg.com or amazon.com are good options)? What is the capacity? How much does it cost?
 <br>
