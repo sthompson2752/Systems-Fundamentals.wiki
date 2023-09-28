@@ -18,8 +18,8 @@
 
 <br>Compare an SSD to a Hard Drive. Do a feature-to-feature comparison for at least 2 features other than size.
 <br>I will compare the hard drive and SSD from the first two questions.
-<br>Seagate hard drive:
-<br>Samsung SSD: 
+<br>Seagate hard drive: SATA, does not mention ECC, PowerBalance feature (cost savings)
+<br>Samsung SSD: SATA, supports ECC, does not mention PowerBalance
 
 <br>Briefly describe the difference between SAN and NAS. Storage Area Network vs. Network-attached storage.
 <br>Storage area network, or SAN, connects via a fast fiber channel and does not rely on a LAN. On the other hand, Network-attached storage, or NAS, uses typical Ethernet connections and does rely on a LAN.
