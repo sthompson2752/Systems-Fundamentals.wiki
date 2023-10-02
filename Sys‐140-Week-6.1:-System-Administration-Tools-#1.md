@@ -9,5 +9,5 @@
 <br>whois - Looks up a given domain name and provides information about it
 <br>movefile - Sets up pending files to be moved/deleted once computer is restarted
 
-<br>...
+<br>This lab involved using Sysinternals Suite to utilize various tools in the command prompt. These tools allowed for several functions. For instance, the hex2dec tool allowed me to convert hexadecimal and decimal numbers within the command prompt. Additionally, the movefile tool allows users to move and delete files from within the command prompt. Sysinternals Suite is a bundle of free tools that can have uses for many different users. By using "/?" after naming one of the tools in the command prompt, I was able to see what the tool was about and how to use it. If I was still unclear of how to use the tool, I could look it up on Google to get more information.
 <br>...
