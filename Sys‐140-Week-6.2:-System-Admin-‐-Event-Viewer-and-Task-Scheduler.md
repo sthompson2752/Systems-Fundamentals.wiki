@@ -2,7 +2,7 @@
 <br>**System Admin - Event Viewer and Task Scheduler**
 
 <br>Explain how someone might use the Task Scheduler maliciously. 
-<br>Someone may use the Task Scheduler maliciously by implementing a task onto a device without the owner's knowledge. This task could involve sending out information or downloading malware.
+<br>Someone may use the Task Scheduler maliciously by implementing a task onto a device without the owner's knowledge. This task could involve sending out information or downloading malware. If it is a reoccurring task, information could be sent out every single day. Without the user knowing, this could happen over a long period of time, putting that person at great risk of identity theft.
 
 <br>How might the Event Viewer be useful when investigating a security incident?
 <br>Event viewer may be useful when investigating a security incident because it can display event levels relating to a system's security. It can show critical, warnings, or errors that may help to establish what exactly happened when a device's security was breached. Along with this, the events can display the time that it occurred and additional information that can help towards the cause.
