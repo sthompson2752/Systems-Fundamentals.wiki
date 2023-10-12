@@ -1,5 +1,5 @@
 **Systems Fundamentals**
 <br>**I/O Lab #1**
 
-<br>...
+<br>This lab investigated the I/O of a computer by using the device manager and performance monitor. The device manager was used to visualize the I/O port addresses in the workstation. For instance, the Standard PS/2 Keyboard uses the I/O port address 60. The port addresses are named in hexadecimal so large decimal numbers can be represented in smaller hexadecimal characters. The performance monitor, or perfmon, was used to see the counters that track activity and properties in the workstation. A graph was made to show the correlation between percent processor time and average disk bytes/read. As there was a spike in one, the other would spike as well. Lastly, a perfmon report was made to view data over a longer amount of time. The report took about 60 seconds to generate and provided a large amount of data that can be analyzed.
 <br>...
