@@ -5,9 +5,9 @@
 <br>Champlain is a local area network, or LAN. This is because it is a network that allows devices to share resources within campus. It is not a personal area network, or PAN, because the whole school is on the network, not just a few personal devices. Additionally, it is not a wide area network, or WAN, because it is not spanning across a large geographic scale, such as a whole city.
 
 <br>Between the OSI and TCP/IP Model, which one seems more useful for describing networks? Justify your answer.
-<br>...
+<br>Personally, I feel that the OSI model is more useful for describing networks. This may just be because that is the model I am learning in my network fundamentals class. The OSI seems to be more helpful because it breaks down information into a little more detail. The TCP/IP model is a little too general and leaves me with more questions when I look at it. The OSI model accurately displays how information is transferred across networks starting from the physical level and going all the way up to the user presentation level. On the other hand, the TCP/IP model describes how information moves specifically in terms of the TCP/IP protocol. The OSI model feels more beginner friendly which is why I feel that is is more useful for describing networks as a whole.
 
 <br>Suppose Champlain College was given a Class A network ID for its network (i.e., it had 224 addresses to assign to computers).  Give one reason why this would be a good thing, and one reason why this might be a bad thing.
 <br>...
 
-<br>reflect
+<br>I appreciated reading this chapter because I actually have a midterm coming up for my Networking Fundamentals class. This chapter seems to sum up everything that I have been learning in that class. Therefore, this week's reading was an easy read for me. One portion that I am still struggling on and need to figure out before my midterm on Tuesday is classless subnetting and building a network around that. This class and the networking class have been crossing over a lot which is something I find helpful. I feel that taking these courses at the same time allows me to learn about the same idea from two different perspectives. This is helping me fill in the gaps that I have regarding how a computer works on the system and network level. 
