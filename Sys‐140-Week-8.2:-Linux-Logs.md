@@ -14,7 +14,7 @@
 <br>
 
 <br>What are some of the open source apache log analysis tools? Introduce a few and discuss their features.
-<br>One open source apache log analysis tool is ___. The basic version of this tool is free.
+<br>One open source apache log analysis tool is Elastic Stack (ELK). The basic version of this tool is free.
 
 <br>Resources:
 <br>
