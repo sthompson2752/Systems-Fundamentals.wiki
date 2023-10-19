@@ -8,7 +8,7 @@
 <br>Curl, or Client URL, is a tool that can be installed into the terminal or command line that allows a user to access HTTP requests without the use of a web browser. In this lab, I used curl to get access to my own web page within the terminal. Firstly, to install curl, use the command "apt-get install curl". By using the command "curl 192.168.l.33/helloworld.html", the contents of my web page showed up in the following lines of the terminal. Curl can be used with other web pages by typing "curl" with the URL to the web page following after. Curl has other functions outside of what was covered in this lab. For instance, curl can be used to download a file to a user's local system if a URL provided leads to a file. A long list of commands involving curl can be found here: https://phoenixnap.com/kb/curl-command#:~:text=curl%20(short%20for%20%22Client%20URL,client%2Dside%20URL%20transfer%20library.
 
 <br>Where are apache2 logs and what do they record?
-<br>[link](www.google.com)
+<br>
 
 <br>How can scripting (bash scripts) help analyze apache2 logs?
 <br>
