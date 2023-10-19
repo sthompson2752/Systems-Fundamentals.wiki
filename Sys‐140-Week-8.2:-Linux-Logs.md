@@ -1,19 +1,19 @@
 **Systems Fundamentals**
 <br>**Linux Logs**
 
-<br>What is bash, how is it used
+<br>What is bash and how is it used?
 <br>Bash is a type of shell that allows users to directly control their operating system from the terminal. Bash is essentially an alternative to the graphical user interface, or GUI, shell. The GUI shell has users control their operating system with menus and a desktop while the bash shell has all controls coming from commands typed in the terminal. Furthermore, a bash script is a text file that has a series of commands that can be run by the operating system. This lab utilized a bash script to run a curl command five times. To do so, I ran the command "nano intruder.bash". "Nano" opens up the file, "intruder" is the name of the new bash script, and ".bash" is what indicates that the file named intruder is a bash script. Once in the bash script, I pasted the command "curl 192.168.l.33/helloworld.html" five times. Back in the terminal, by running "bash intruder.bash", I as able to run the commands that were inside the bash script. My web page displayed five times in the terminal.
 
-<br>What is curl, how is it used
+<br>What is curl and how is it used?
 <br>Curl is a tool that can be installed into the terminal or command line that allows a user to access HTTP requests without the use of a web browser. In this lab, I used curl to get access to my own web page within the terminal. Firstly, to install curl, use the command "apt-get install curl". By using the command "curl 192.168.l.33/helloworld.html", the contents of my web page showed up in the following lines of the terminal. Curl can be used with other web pages by typing "curl" with the URL to the web page following after.
 
-<br>Where are apache2 logs and what do they record
+<br>Where are apache2 logs and what do they record?
 <br>
 
-<br>How can scripting (bash scripts) help analyze apache2 logs
+<br>How can scripting (bash scripts) help analyze apache2 logs?
 <br>
 
-<br>What are some of the open source apache log analysis tools, introduce a few and discuss their features.
+<br>What are some of the open source apache log analysis tools? Introduce a few and discuss their features.
 <br>
 
 <br>Resources:
