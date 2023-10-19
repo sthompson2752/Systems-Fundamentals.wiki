@@ -8,7 +8,7 @@
 <br>Curl, or Client URL, is a tool that can be installed into the terminal or command line that allows a user to access HTTP requests without the use of a web browser. In this lab, I used curl to get access to my own web page within the terminal. Firstly, to install curl, use the command "apt-get install curl". By using the command "curl 192.168.l.33/helloworld.html", the contents of my web page showed up in the following lines of the terminal. Curl can be used with other web pages by typing "curl" with the URL to the web page following after. Curl has other functions outside of what was covered in this lab. For instance, curl can be used to download a file to a user's local system if a URL provided leads to a file. A long list of commands involving curl can be found here: https://phoenixnap.com/kb/curl-command#:~:text=curl%20(short%20for%20%22Client%20URL,client%2Dside%20URL%20transfer%20library.
 
 <br>Where are apache2 logs and what do they record?
-<br>Apache2 logs are 
+<br>Apache2 logs are records of events that occurred that were handled by the Apache web server. Events include external requests, replies from Apache, and internal actions made. The Apache web server is an open source HTTP client web server. There are two forms of apache2 logs: access and error. Access logs hold data regarding requests that the Apache web server is receiving. Examples of this include how long the server takes to respond and types of pages that users are viewing. ("Apache Logging," 2022).
 
 <br>How can scripting (bash scripts) help analyze apache2 logs?
 <br>
@@ -16,5 +16,6 @@
 <br>What are some of the open source apache log analysis tools? Introduce a few and discuss their features.
 <br>One open source apache log analysis tool is the Elastic Stack. This tool is part of the ELK stack and allows for apache logs to be parsed and analyzed. A large amount of logs can be managed with ease and critical data can be seen (who the users are, how they are accessing, and when they are doing so). The basic version of this tool is free but the features can be limited. Another open source apache log analysis tool is GoAccess. GoAccess is a log manager that has the ability to analyze apache logs. This tool can be used on a browser or in a terminal. The dashboard is GoAccess is quite detailed and has customizable colors to suit user preference. It is very fast and works in real-time when analyzing logs. A final open source apache log analysis tool is http Logs Viewer, formally known as Apache Logs Viewer. This tools enables users to analyze and monitor server logs, including apache logs. Moreover, it works with IP addresses, uses user-friendly data charts, and works well for geographical analysis ("Top Apache Log," 2020).
 
-<br>Resources:
+<br>Resource:
+<br>*Apache logging basics - The ultimate guide to logging*. Log Analysis | Log Monitoring by Loggly. (2022, September 28). https://www.loggly.com/ultimate-guide/apache-logging-basics/#:~:text=The%20Apache%20log%20records%20events,internal%20to%20the%20Apache%20server. 
 <br>*Top apache log analyzer tools (free and paid): Tek-Tools. TekTools*. (2020, October 27). https://www.tek-tools.com/cloud/top-apache-log-analyzer-tools 
