@@ -1,5 +1,5 @@
 **Systems Fundamentals**
 <br>**Scripting #1**
 
-<br>...
+<br>This lab introduced the Powershell and utilized scripts more. Powershell is a more powerful version of the Command Prompt. It has similar commands to the Command Prompt but also has additional ones unique to itself. This lab used the Get-Command to find the "SHA256 hash". The test-path command was also used to see if a file existed in the given path. For instance, when I used the test-path command and the path of the file I created, I was given the output of True. Once I deleted the file and ran the same command, I was given a False output. To make a script, I created a text file in Notepad and typed the get-date command. When I called on the text file in the Powershell, I was able to have it run the command that was in the file. In this case, the get-date command was run and the current date displayed as an output.
 <br>...
