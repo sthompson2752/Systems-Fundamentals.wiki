@@ -1,5 +1,5 @@
 **Systems Fundamentals**
 <br>**Scripting #2**
 
-<br>...
-<br>...
+<br>This lab involved using the terminal to create various scripts and run them. Some of the scripts also utilized Python.
+<br>I enjoyed this lab because I am currently also taking a Python course. Seeing Python used in a context outside of my Python course was refreshing. It was also nice to read through the code provided and be able to understand what is expected to execute. I had some difficulty typing the path for the file exist script because I am used to writing paths on Windows operating systems. In Windows, I am able to just copy the path from File Explorer and paste it. I could not figure out how to do something similar in Ubuntu and the path shown did not have my name ("savannahthompson"). Professor Paligu showed me that I needed to add the user, my name, to the path in order to get to the location of the file. I would not have figured this out on my own because it does not appear this way on the screen.
