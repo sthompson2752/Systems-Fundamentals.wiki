@@ -2,7 +2,7 @@
 <br>**Forensic Images**
 
 <br>What is a digital forensic image?
-<br>A digital forensic image is essentially a copy of a device's disk. This allows digital forensic investigators to pull data out of the disk and parse it without contaminating the original disk. The original disk always needs to be left as it is so that any evidence on it does not get destroyed or changed. Tools such as FTK Imager allow investigators to take images of disks. It can take a bit of time depending on how large the disk is as well. Additionally, it is common practice to make a copy of the original image and use that as the working copy. This way, the original image will always be available to revert back to in the event that something goes wrong. 
+<br>A digital forensic image is essentially a copy of a device's disk. This allows digital forensic investigators to pull data out of the disk and parse it without contaminating the original disk. The original disk always needs to be left as it is so that any evidence on it does not get destroyed or changed. Tools such as FTK Imager allow investigators to take images of disks. It can take a bit of time depending on how large the disk is as well. Additionally, it is common practice to make a copy of the original image and use that as the working copy. This way, the original image will always be available to revert back to in the event that something goes wrong. Investigators will always make images of the evidence they are working with because if they do happen to cause any changes to the original evidence, they could be held accountable.
 
 <br>What is "proprietary forensic image format" and what is "raw forensic image format"?
 <br>...
