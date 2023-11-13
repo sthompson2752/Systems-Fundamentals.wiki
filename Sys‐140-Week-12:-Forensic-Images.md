@@ -8,4 +8,4 @@
 <br>...
 
 <br>What is a write-blocker and how is it used during imaging a hard disk?
-<br>A write-blocker causes users to not be allowed to make any changes to an image of a hard disk. It makes the disk read only so that no alterations are made. This protects the disk from any malicious or accidental changes and therefore protects the evidence of a case. Write-blockers help to support the chain of custody as well.
+<br>A write-blocker causes users to not be allowed to make any changes to an image of a hard disk. It makes the disk read only so that no alterations are made. In other words, anyone viewing the disk will only have the ability to read the information available. This protects the disk from any malicious or accidental changes and therefore protects the evidence of a case. Write-blockers help to support the chain of custody as well.
