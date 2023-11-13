@@ -1,5 +1,5 @@
 **Systems Fundamentals**
 <br>**Forensic Lab**
 
-<br>...
+<br>This lab used the the Sleuth Kit in the terminal to investigate files within a disk. The first command used was "fsstat". This enabled me to view generalized information about the disk including the file system type and volume serial number. After this, the "fls" tool was used. "fls" shows all of the files and directories in the image. By using the "-d" option, I was able to only see the deleted files. By using the "-D" option, I was able to see only the directories. Then, "fcat" was used. This command is used to output all information in a file. I was able to export the information into other files to view them, view only the MD5 hash, and view the contents directly in the terminal. The Sleuth Kit is a great tool for digital forensic investigators because it allows them to analyze data of an imaged disk. This helps them pull information out taht can be helpful to the case that they are currently working on.
 <br>...
