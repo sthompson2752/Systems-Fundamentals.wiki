@@ -9,3 +9,6 @@
 
 <br>What is a write-blocker and how is it used during imaging a hard disk?
 <br>A write-blocker causes users to not be allowed to make any changes to an image of a hard disk. It makes the disk read only so that no alterations are made. In other words, anyone viewing the disk will only have the ability to view the information available. This protects the disk from any malicious or accidental changes and therefore protects the evidence of a case. Write-blockers help to support the chain of custody as well. The chain of custody is a record of any people who handled evidence to prove to the court that the evidence was not altered in any way. Write-blockers work with the chain of custody to uphold the integrity of a case. Without write-blockers, investigators would likely make small accidental changes to images which could make the entire disk inadmissible in court.
+
+<br>Resource:
+https://www.magnetforensics.com/blog/dvr-examiner-forensic-images-for-dvr-analysis-e01-or-dd/#:~:text=First%2C%20raw%20image%20files%20do,to%20be%20the%20superior%20format.
