@@ -6,10 +6,10 @@
 
 <br>Where does PHP and ASP code gets executed? Can you access to code from these programming languages from your web browser?
 one is yes one is no
-<br>Hypertext Preprocessor, or PHP, is a scripting/coding language based in C and used for website generation. Active Server Pages, or ASP, is based in Visual basic syntax and . Both PHP and ASP execute on the server side. 
+<br>Hypertext Preprocessor, or PHP, is a scripting/coding language based in C and used for website generation. Active Server Pages, or ASP, is based in Visual basic syntax and . Both PHP and ASP execute on the server side. Furthermore, neither PHP or ASP code can be accessed from the web browser.
 
 <br>Where does JavaScript code get executed? Can you access to code from this programming language from your web browser?
-<br>JavaScript is a scripting/coding language that is largely used for HTML and the World Wide Web. Nearly all websites use JavaScript as is executed on the client side. In other words, the web browser is processing the code, not the web server. 
+<br>JavaScript is a scripting/coding language that is largely used for HTML and the World Wide Web. Nearly all websites use JavaScript as is executed on the client-side. In other words, the web browser is processing the code, not the web server. In addition to this, JavaScript code can be accessed from the web browser. This is due to the fact that JavaScript is client-side, meaning that the web server is not executing the code before it arrives to the client. 
 
 <br>What is client-side storage? What is the difference between cookies and IndexedDB?
 <br>Client-side storage is made of JavaScript APIs that enable data to be stored on the client instead of the server. It is very similar to server-side storage but is used for different reasons. Some uses for client-side storage include saving data locally, personalizing site preferences, and persisting previous site activity ("Client-side storage"). Cookies are small text files that contain user information for websites. They are accessible on the server-side but are unable to store a lot of data and can possibly slow applications when they get overloaded. On the other hand IndexedDB allows for a large amount of browser data to be stored. It can hold a lot more data than a cookie and works asynchronously (Husen, 2023).
