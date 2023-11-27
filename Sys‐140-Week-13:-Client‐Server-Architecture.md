@@ -6,7 +6,7 @@
 
 <br>Where does PHP and ASP code gets executed? Can you access to code from these programming languages from your web browser?
 one is yes one is no
-<br>Hypertext Preprocessor, or PHP, is a scripting/coding language based in C and used for website generation. Active Server Pages, or ASP, is based in Visual basic syntax and . Both PHP and ASP execute on the server side. Furthermore, neither PHP or ASP code can be accessed from the web browser.
+<br>Hypertext Preprocessor, or PHP, is a scripting/coding language based in C and used for website generation. Active Server Pages, or ASP, is based in Visual basic syntax and . Both PHP and ASP execute on the server side. Furthermore, neither PHP or ASP code can be accessed from the web browser. This is due to the fact that the code is already processed in the server before the data is sent over to the client's web browser. 
 
 <br>Where does JavaScript code get executed? Can you access to code from this programming language from your web browser?
 <br>JavaScript is a scripting/coding language that is largely used for HTML and the World Wide Web. Nearly all websites use JavaScript as it is executed on the client-side. If a user were to right click on a web site and press inspect, they would be able to see all of the JavaScript code used to make the web site functional. In other words, the web browser is processing the code, not the web server. In addition to this, JavaScript code can be accessed from the web browser. This is due to the fact that JavaScript is client-side, meaning that the web server is not executing the code before it arrives to the client. In fact, JavaScript code can be typed in the browser search bar and processed this way.
