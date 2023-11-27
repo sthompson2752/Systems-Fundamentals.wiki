@@ -12,7 +12,8 @@ one is yes one is no
 <br>JavaScript is a scripting/coding language that is largely used for HTML and the World Wide Web. Nearly all websites use JavaScript as is executed on the client side. In other words, the web browser is processing the code, not the web server. 
 
 <br>What is client-side storage? What is the difference between cookies and IndexedDB?
-<br>...
+<br>Client-side storage is made of JavaScript APIs that enable data to be stored on the client instead of the server. It is very similar to server-side storage but is used for different reasons. Some uses for client-side storage include saving data locally, personalizing site preferences, and persisting previous site activity ("Client-side storage").
 
 <br>Resources
+<br>Client-side storage. MDN Web Docs. (n.d.). https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Client-side_storage 
 <br>Terra, J. (2023, August 7). What is client-server architecture? everything you should know. Simplilearn.com. https://www.simplilearn.com/what-is-client-server-architecture-article 
