@@ -12,7 +12,7 @@ one is yes one is no
 <br>JavaScript is a scripting/coding language that is largely used for HTML and the World Wide Web. Nearly all websites use JavaScript as is executed on the client side. In other words, the web browser is processing the code, not the web server. 
 
 <br>What is client-side storage? What is the difference between cookies and IndexedDB?
-<br>Client-side storage is made of JavaScript APIs that enable data to be stored on the client instead of the server. It is very similar to server-side storage but is used for different reasons. Some uses for client-side storage include saving data locally, personalizing site preferences, and persisting previous site activity ("Client-side storage").
+<br>Client-side storage is made of JavaScript APIs that enable data to be stored on the client instead of the server. It is very similar to server-side storage but is used for different reasons. Some uses for client-side storage include saving data locally, personalizing site preferences, and persisting previous site activity ("Client-side storage"). Cookies are small text files that contain user information for websites. They are accessible on the server-side but are unable to store a lot of data and can possibly slow applications when they get overloaded. On the other hand IndexedDB allows for a large amount of browser data to be stored. It can hold a lot more data than a cookie and works asynchronously.
 
 <br>Resources
 <br>Client-side storage. MDN Web Docs. (n.d.). https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Client-side_storage 
