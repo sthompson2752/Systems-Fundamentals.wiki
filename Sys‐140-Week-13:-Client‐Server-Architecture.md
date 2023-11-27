@@ -2,7 +2,7 @@
 <br>**Client-Server Architecture**
 
 <br>What is Client-Server architecture?
-<br>some codes do not execute, send as code to be executed in web browser
+<br>Client-server architecture is the format in computer networks where clients, or user end devices, are able to obtain information from a server, or central host device. In more detail, the client is essentially a person using a device to access a certain service and a server is a computer that allows clients to access the service. The idea came about in the beginning of the 1980s when larger networks started to surface. It arose from a need for a way to allow data to be processed throughout a neatwork with multiple end devices. Servers are able to process email, printing, internet connection, and more. They are typically physical devices but nowadays the cloud is allowing for virtual servers to exist. A simple process between a client and server goes as follows: the client sends a request to the server, the server processes the request, and the server replies to the client (Terra, 2023). 
 
 <br>Where does PHP and ASP code gets executed? Can you access to code from these programming languages from your web browser?
 one is yes one is no
@@ -13,3 +13,6 @@ one is yes one is no
 
 <br>What is client-side storage? What is the difference between cookies and IndexedDB?
 <br>...
+
+<br>Resources
+<br>Terra, J. (2023, August 7). What is client-server architecture? everything you should know. Simplilearn.com. https://www.simplilearn.com/what-is-client-server-architecture-article 
